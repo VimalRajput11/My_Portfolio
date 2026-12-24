@@ -155,14 +155,14 @@ const Contact = () => {
     <Container id='contact'>
       <Wrapper>
         <Title>Contact</Title>
-        <Desc>Feel free to reach out to me for any questions or opportunities!</Desc>
+        <Desc>Have a role, project, or collaboration in mind? Feel free to reach out.</Desc>
         <ContactForm ref={form} onSubmit={handleSubmit}>
-          <ContactTitle>Email Me 🚀</ContactTitle>
+          <ContactTitle>Get in Touch</ContactTitle>
           <ContactInput placeholder="Your Email" name="email" required />
           <ContactInput placeholder="Your Name" name="name" required />
           <ContactInput placeholder="Subject" name="subject" required />
           <ContactInputMessage placeholder="Message" name="message" rows="4" required />
-          <ContactButton type="submit" value="Send" />
+          <ContactButton type="submit" value="Send Message" />
         </ContactForm>
         <Snackbar
           open={open}

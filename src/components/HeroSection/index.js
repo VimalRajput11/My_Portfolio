@@ -16,7 +16,7 @@ const HeroSection = () => {
                     <HeroLeftContainer id="Left">
                         <Title>Hi, I am <br /> {Bio.name}</Title>
                         <TextLoop>
-                            Aspiring
+                            I am
                             <Span>
                                 <Typewriter
                                     options={{

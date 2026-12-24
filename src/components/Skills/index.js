@@ -117,6 +117,7 @@ const SkillItem = styled.div`
 const SkillImage = styled.img`
   width: 24px;
   height: 24px;
+  object-fit: contain;
 `
 
 
@@ -125,7 +126,7 @@ const Skills = () => {
     <Container id="skills">
       <Wrapper>
         <Title>Skills</Title>
-        <Desc>Here are some of my skills on which I am working.
+        <Desc>Core technologies, frameworks, and tools I use to build and deploy full-stack applications.
         </Desc>
         <SkillsContainer>
           {skills.map((skill) => (
@@ -134,7 +135,7 @@ const Skills = () => {
               <SkillList>
                 {skill.skills.map((item) => (
                   <SkillItem>
-                    <SkillImage src={item.image}/>
+                    <SkillImage src={item.image} alt={item.name} />
                     {item.name}
                   </SkillItem>
                 ))}

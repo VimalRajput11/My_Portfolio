@@ -100,7 +100,7 @@ function Footer() {
           {/* <SocialMediaIcon href={Bio.insta} target="display"><InstagramIcon /></SocialMediaIcon> */}
         </SocialMediaIcons>
         <Copyright>
-          &copy; 2025 Vimal Rajput. All rights reserved.
+          &copy; 2026 Vimal Rajput. All rights reserved.
         </Copyright>
 
       </FooterWrapper>
